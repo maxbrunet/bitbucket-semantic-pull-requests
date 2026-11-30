@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.246](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.245...v1.0.246) (2026-11-30)
+
+### Miscellaneous Chores
+
+* **deps:** update actions/setup-go action to v7.1.0 ([#1059](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1059)) ([335b6af](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/335b6af675e3bdfe57bf3f527347c59fdbe68be2))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.3 ([#1061](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1061)) ([36bd7cf](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/36bd7cf31ba5ce0249ae9867b78dd272fd1ec2a0))
+* **deps:** update github/codeql-action action to v4.39.4 ([#1062](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1062)) ([0325f5e](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/0325f5ed10a9dde13fa2f11aaeb1badc3c7e6dd2))
+* **deps:** update github/codeql-action action to v4.39.5 ([#1063](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1063)) ([439338d](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/439338d2e22f3802a532f0505f8051446964315d))
+* **deps:** update sigstore/cosign-installer action to v4.1.4 ([#1064](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1064)) ([d993bd7](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/d993bd7b8522a7e2aaecff1621fef4df0038cdf5))
+
+### Build System
+
+* **deps:** update module github.com/ktrysmt/go-bitbucket to v0.12.0 ([#1065](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1065)) ([c04701e](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/c04701ed755cf89e50c883c7e5c321648d23bdd5))
+
 ## [1.0.245](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.244...v1.0.245) (2026-11-13)
 
 ### Miscellaneous Chores
