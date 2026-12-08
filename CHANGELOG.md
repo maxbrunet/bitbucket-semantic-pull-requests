@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.247](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.246...v1.0.247) (2026-12-08)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency goreleaser/goreleaser to v2.20.4 ([#1066](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1066)) ([b63417c](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/b63417c15917bd1de44b28a969fde17b18687ac9))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.5 ([#1067](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1067)) ([189f629](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/189f6297fbe4527bca9772b0451448aeeeaf5345))
+
+### Build System
+
+* **deps:** update go toolchain directive to v1.27.5 ([#1068](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1068)) ([f399656](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/f399656d3c5bfeca8f087d02d123418842ffad14))
+
 ## [1.0.246](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.245...v1.0.246) (2026-11-30)
 
 ### Miscellaneous Chores
