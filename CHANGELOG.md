@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.248](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.247...v1.0.248) (2027-01-01)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency golangci/golangci-lint to v2.16.0 ([#1070](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1070)) ([827a69d](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/827a69d1dcafe3847a242580cbc8dcf8c84471c3))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.6 ([#1071](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1071)) ([4a58d19](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/4a58d19a8b26ffccc3fe52f87c1368c09d0686c8))
+* **deps:** update dependency goreleaser/goreleaser to v2.20.7 ([#1074](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1074)) ([1ae4061](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/1ae406128f1747bac94b8ce24aea3d81f32dd75f))
+* **deps:** update github/codeql-action action to v4.39.6 ([#1069](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1069)) ([969caf4](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/969caf48888562fcc2ef1200148507a64f1d20e7))
+* **deps:** update github/codeql-action action to v4.39.7 ([#1072](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1072)) ([10c9ed1](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/10c9ed16d9a302ad6b42af0a7d20b15ae42416b0))
+* **deps:** update golangci/golangci-lint-action action to v10 ([#1073](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1073)) ([b94891c](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/b94891c1888bf4deed167376ecf012bdd61219e3))
+* **renovate:** fix riscv-runner runner custom datasource ([#1075](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1075)) ([2337ffb](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/2337ffbf6f1b1ad40057d98dcf7a65405847e995))
+
+### Build System
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 9616212 ([#1076](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/issues/1076)) ([4d9cfa8](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/commit/4d9cfa850d16382797325744c9bbabb0090c4842))
+
 ## [1.0.247](https://github.com/maxbrunet/bitbucket-semantic-pull-requests/compare/v1.0.246...v1.0.247) (2026-12-08)
 
 ### Miscellaneous Chores
